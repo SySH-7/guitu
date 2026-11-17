@@ -4,7 +4,7 @@
 
 <h1 align="center">归途</h1>
 <p align="center"><b>读过的书，看过的电影，走过的地方。</b><br>把生活，慢慢归档。</p>
-<p align="center">免费开源的 Android 生活记录 App · 不登录 · 无广告 · 本地保存</p>
+<p align="center">开源 Android 生活记录 App · 书影旅途 · 本地保存 · AI 回顾</p>
 
 <p align="center">
   <a href="https://github.com/SySH-7/guitu/releases/download/v0.4.1/guitu-v0.4.1-android-signed.apk"><img src="https://img.shields.io/badge/下载_Android-v0.4.1-2B6E38?style=for-the-badge&logo=android&logoColor=white" alt="下载 Android v0.4.1"></a>
@@ -31,10 +31,9 @@
 
 归途 AI 可根据已有书籍、影视与地点记录回答问题，生成年度总结和近期分析，并推荐书籍、影视或地点。各功能需要主动点击生成。
 
-在用户页配置 DeepSeek、Kimi、GLM、Claude、GPT、Gemini、Qwen、Grok 或自定义 OpenAI 兼容接口，填写自己的 API 密钥并测试连接。Android 6 及以上可使用 AI 配置，配置单独加密保存，不包含导出中。
+在用户页选择 DeepSeek、Kimi、GLM、Claude、GPT、Gemini、Qwen、Grok 或自定义 OpenAI 兼容接口，填写 API 密钥并测试连接。AI 功能适用于 Android 6 及以上；点击生成后，相关记录将发送给所选服务商，具体费用由服务商计费。
 
 ## 快捷记录
-
 
 归途将阅读、影视和旅途放在同一个本地档案里。用评分和备注留下感受，再通过书影统计与省级 / 市级足迹地图回顾自己的生活。
 
@@ -48,15 +47,13 @@
 
 ## 界面预览
 
-下图使用 **0.3.1 原始 Flutter 界面与演示数据**生成，展示真实组件布局。设备响应由截图环境提供演示输入；相机、定位和照片权限以 Android 设备实际授权为准。截图说明见 [来源与生成方式](docs/screenshots/v0.3.1/README.md)。
+| 生活档案 | 书影统计 |
+| :---: | :---: |
+| <img src="docs/screenshots/v0.4.1/home.png" width="280" alt="首页：书籍、影视和地点记录"> | <img src="docs/screenshots/v0.4.1/statistics.png" width="280" alt="书影：阅读和观影统计"> |
 
-| 首页与最近记录 | 书影统计 | 省级足迹 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/v0.3.1/home.png" width="220" alt="归途 0.3.1 首页，阅读影视旅途概览与右下角快捷入口"> | <img src="docs/screenshots/v0.3.1/statistics.png" width="220" alt="书影月度统计与类型分布，演示数据"> | <img src="docs/screenshots/v0.3.1/travel-province.png" width="220" alt="归途 0.3.1 省级足迹地图与省份列表，演示数据"> |
-
-| 作品名确认 | 相册结果审核 | 用户与数据管理 |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/v0.3.1/confirm-title.png" width="220" alt="封面识别后确认作品名称，演示候选文字"> | <img src="docs/screenshots/v0.3.1/photo-review.png" width="220" alt="相册扫描结果审核，确认后才导入，演示数据"> | <img src="docs/screenshots/v0.3.1/settings.png" width="220" alt="用户页相册批量导入地点、深色模式与 JSON 数据备份入口"> |
+| 旅途足迹 | 归途 AI |
+| :---: | :---: |
+| <img src="docs/screenshots/v0.4.1/travel.png" width="280" alt="旅途：省级足迹地图"> | <img src="docs/screenshots/v0.4.1/ai.png" width="280" alt="归途 AI：提问、年度总结、近期分析和随机推荐"> |
 
 ## 功能与数据
 
@@ -65,7 +62,7 @@
 - **回顾与统计**：首页概览、月度 / 年度书影图表、类型分布、省级 / 市级足迹地图。
 - **快捷录入**：本地封面 OCR 确认作品名、当前位置省市预填、相册历史旅途审核导入。
 - **主题与备份**：浅色 / 深色模式，JSON 导出与导入。
-- **本地优先**：不要求注册，不包含广告、行为追踪或远程统计服务；记录默认保存在 Android 应用私有目录。
+- **本地保存**：记录保存在 Android 应用私有目录，可通过 JSON 导入与导出。
 
 ## 支持与反馈
 
@@ -129,13 +126,6 @@ android/                # 原生 Android 工程
 市级足迹地图优先使用天地图市级行政区划面数据。对于数据源中未提供独立市级面的直辖市、港澳台及部分省直管或特殊县级区域，应用使用同源省级行政区划面作为可视化兜底，以避免足迹区域空缺。
 
 </details>
-
-## 后续计划
-
-- 探索自接 API 的 AI 功能。
-- 持续优化功能展示与使用体验。
-
-以上为后续方向，尚不属于当前 Android 0.3.1 的功能。
 
 ## 开源许可
 
